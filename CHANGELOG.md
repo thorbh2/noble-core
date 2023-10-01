@@ -5,3 +5,4 @@
 - 2023-09-30: add security notes
 - 2023-10-01: optimize tokenURI loop
 - 2023-10-01: add metadata generation script
+- 2023-10-01: add opensea metadata fields
