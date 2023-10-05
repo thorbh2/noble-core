@@ -6,3 +6,4 @@
 - 2023-10-01: optimize tokenURI loop
 - 2023-10-01: add metadata generation script
 - 2023-10-01: add opensea metadata fields
+- 2023-10-05: configure hardhat network
