@@ -9,3 +9,4 @@
 - 2023-10-05: configure hardhat network
 - 2023-10-07: fix royalty calculation
 - 2023-10-11: fix royalty calculation
+- 2023-10-13: add frontend skeleton
